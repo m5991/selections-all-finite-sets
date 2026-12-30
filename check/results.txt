@@ -1,0 +1,16 @@
+== 1. Lean: compile the file and print the axioms
+⚠ [18250/18252] Built ExtendSelections (14s)
+warning: ExtendSelections.lean: imports `Mathlib` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+info: ExtendSelections.lean:1126:0: 'FiniteSets.extends_iff' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: ExtendSelections.lean:1127:0: 'FiniteSets.extends_finiteFamily_iff' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: ExtendSelections.lean:1128:0: 'FiniteSets.question_46' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: ExtendSelections.lean:1129:0: 'FiniteSets.question_50' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: ExtendSelections.lean:1130:0: 'FiniteSets.hasSelection_finiteSets_iff' depends on axioms: [propext, Classical.choice, Quot.sound]
+⚠ [18251/18252] Ran ExtendSelections:irArts
+warning: ExtendSelections.lean: imports `Mathlib` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+Build completed successfully (18252 jobs).
+== 2. Lean's own kernel again, reading the compiled file (leanchecker-paranoid)
+accepted
+== 3. nanoda, an independent kernel written in Rust, on the exported proof
+Checked 11209 declarations with no errors
+The statements as nanoda reads them are in check/nanoda_statements.txt
