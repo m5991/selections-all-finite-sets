@@ -75,8 +75,13 @@ GitHub user lucaswiman). In that proof the new selection extends the given one, 
 although the question is not mentioned. The proof uses our Lemma 1 for sets with n + 1 points. We found
 the lemma and the extension independently and saw that proof on 30 December, after ours was finished.
 
-**What we add:** one can go to all finite sets at once, and the exact condition for this: the primes p >
-n.
+**Theorem B is a consequence of earlier results.** One can go from F_{k−1}(X) to F_k(X) for k = n + 1, …,
+m, one step at a time, with the theorem of Cruz Chapital if k is not a prime and with the extension in the
+proof of TBE-OP-2893. We noticed this only after the first version of this page.
+
+**What we add:** Theorem A, that is, one can go to all finite sets at once, and the exact condition for
+this: the primes p > n. Finitely many steps are not enough for this, because near a finite set there are
+sets with arbitrarily many points. We also give one proof for both theorems.
 
 ## Sources, and how we know them
 

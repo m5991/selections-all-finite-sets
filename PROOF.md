@@ -51,8 +51,11 @@ our Lemma 1 for sets with n + 1 points: what we call the core is the set of the 
 contractions" there. We found the lemma and the proof below independently and saw that proof afterwards;
 the lemma is theirs as well as ours.
 
-All these results are contained in Theorem B. New are, as far as we know, Theorem A, Theorem B for m > n +
-1, and their corollaries for Σ(X). Continuous selections for all the families F_n(X), found one after the
+All these results are contained in Theorem B. Theorem B itself follows from two of them by finitely many
+steps: go from F_{k−1}(X) to F_k(X) for k = n + 1, …, m; if k is a prime, use the given selection for [X]^k,
+otherwise the one that Cruz Chapital's theorem gives; the proof of TBE-OP-2893 extends the selection at
+hand in each step. So we do not claim Theorem B as new. New are, as far as we know, Theorem A and its
+corollaries for Σ(X). Continuous selections for all the families F_n(X), found one after the
 other, do not give one for Σ(X) at once: a set S ∈ Σ(X) that contains a non-isolated point of X has in
 each of its neighbourhoods sets with arbitrarily many points, so that continuity at S concerns all numbers
 n at the same time.
